@@ -1,0 +1,120 @@
+{
+  "stand": "2026-12-14",
+  "jahr": 2026,
+  "hinweis": "Papierkram – Zuordnung von Briefen zu Steuerbereichen. Keine Steuerberatung. Geprüft am 14.12.2026.",
+  "steuer": {
+    "handwerker": {
+      "stichwoerter": [
+        "handwerk",
+        "maler",
+        "sanitär",
+        "heizungsbau",
+        "elektro",
+        "dachdecker",
+        "schornsteinfeger",
+        "reparatur",
+        "montage",
+        "installateur",
+        "tischler",
+        "fliesen",
+        "arbeitslohn",
+        "lohnanteil"
+      ],
+      "elster": "Anlage Haushaltsnahe Aufwendungen, Bereich Handwerkerleistungen"
+    },
+    "haushalt": {
+      "stichwoerter": [
+        "reinigung",
+        "gartenpflege",
+        "haushaltshilfe",
+        "hausmeister",
+        "winterdienst",
+        "pflegedienst",
+        "treppenhaus"
+      ],
+      "elster": "Anlage Haushaltsnahe Aufwendungen, Bereich haushaltsnahe Dienstleistungen"
+    },
+    "spenden": {
+      "stichwoerter": [
+        "spende",
+        "zuwendungsbestätigung",
+        "spendenbescheinigung",
+        "zuwendung"
+      ],
+      "elster": "Anlage Sonderaufwendungen, Bereich Zuwendungen (Spenden und Mitgliedsbeiträge)"
+    },
+    "krankheit": {
+      "stichwoerter": [
+        "apotheke",
+        "zahnarzt",
+        "arztpraxis",
+        "rezept",
+        "brille",
+        "optiker",
+        "physiotherapie",
+        "zuzahlung",
+        "hörgerät"
+      ],
+      "elster": "Anlage Außergewöhnliche Belastungen, Bereich Krankheitskosten"
+    },
+    "werbungskosten": {
+      "stichwoerter": [
+        "fachliteratur",
+        "arbeitsmittel",
+        "fortbildung",
+        "gewerkschaft",
+        "bewerbung",
+        "arbeitszimmer"
+      ],
+      "elster": "Anlage N, Bereich Werbungskosten"
+    },
+    "vorsorge": {
+      "stichwoerter": [
+        "beitragsbescheinigung",
+        "haftpflicht",
+        "unfallversicherung",
+        "berufsunfähigkeit",
+        "rürup"
+      ],
+      "elster": "Anlage Vorsorgeaufwand"
+    },
+    "altersvorsorge": {
+      "stichwoerter": [
+        "riester",
+        "altersvorsorgevertrag",
+        "altersvorsorgebeiträge",
+        "zulagenantrag",
+        "zulagenstelle",
+        "anlage av"
+      ],
+      "elster": "Anlage AV (Altersvorsorgebeiträge)"
+    },
+    "kapital": {
+      "stichwoerter": [
+        "jahressteuerbescheinigung",
+        "steuerbescheinigung",
+        "kapitalerträge",
+        "kapitalertragsteuer",
+        "freistellungsauftrag",
+        "zinsen",
+        "dividende",
+        "anlage kap"
+      ],
+      "elster": "Anlage KAP (Einkünfte aus Kapitalvermögen)"
+    },
+    "kinderbetreuung": {
+      "stichwoerter": [
+        "kita",
+        "kindergarten",
+        "tagesmutter",
+        "hort",
+        "kinderbetreuung"
+      ],
+      "elster": "Anlage Kind, Bereich Kinderbetreuungskosten"
+    },
+    "sonstiges": {
+      "stichwoerter": [],
+      "elster": "Bitte selbst zuordnen"
+    }
+  }
+}
